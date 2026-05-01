@@ -1,0 +1,373 @@
+<!doctype html>
+<html class="no-js" lang="">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Keshaan Pitt | Portfolio</title>
+  <link rel="stylesheet" href="https://www.w3schools.com/w3css/4/w3.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="A professional portfolio showcasing my journey in academic quality, data analysis, and corporate responsibility.">
+
+  <meta property="og:title" content="">
+  <meta property="og:type" content="">
+  <meta property="og:url" content="">
+  <meta property="og:image" content="">
+  <meta property="og:image:alt" content="">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.png">
+
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#fafafa">
+</head>
+
+<body class="theme-bg w3-content" style="max-width:1600px">
+  <div id="loader-wrapper" class="loader-bg">
+    <div class="loader"></div>
+  </div>
+
+  <!-- Sidebar/menu -->
+  <nav class="w3-sidebar w3-collapse portfolio-sidebar w3-animate-left" style="z-index:3;width:300px;" id="mySidebar">
+    <div class="w3-container">
+      <a href="#" onclick="w3_close()" class="w3-hide-large w3-right w3-jumbo w3-padding" title="close menu" style="color: var(--accent-primary)">
+        <i class="fa fa-remove"></i>
+      </a>
+      <div class="w3-padding-small">
+        <div class="user-avatar w3-margin-bottom">KP</div>
+      </div>
+      <h4 class="brand-text" style="font-size: 18px;"><b>KESHAAN PITT</b></h4>
+      <p class="text-dim" style="font-size: 11px;">Professional Portfolio</p>
+
+      <div class="w3-padding-small">
+        <label for="accent-color" class="text-dim" style="font-size: 11px; display: block; margin-bottom: 2px;">ACCENT COLOUR</label>
+        <input type="color" id="accent-color" value="#0284c7" class="color-picker">
+      </div>
+    </div>
+    <div class="w3-bar-block">
+      <a href="#about" onclick="w3_close()" class="w3-bar-item w3-button w3-padding nav-item"><i class="fa fa-user fa-fw w3-margin-right"></i>ABOUT</a>
+      <a href="#projects" onclick="w3_close()" class="w3-bar-item w3-button w3-padding nav-item"><i class="fa fa-th-large fa-fw w3-margin-right"></i>PROJECTS</a>
+      <a href="#experience" onclick="w3_close()" class="w3-bar-item w3-button w3-padding nav-item"><i class="fa fa-briefcase fa-fw w3-margin-right"></i>EXPERIENCE</a>
+      <a href="#evaluation" onclick="w3_close()" class="w3-bar-item w3-button w3-padding nav-item"><i class="fa fa-file-text fa-fw w3-margin-right"></i>EVALUATION</a>
+    </div>
+  </nav>
+
+  <!-- Overlay effect when opening sidebar on small screens -->
+  <div class="w3-overlay w3-hide-large w3-animate-opacity" onclick="w3_close()" style="cursor:pointer" title="close side menu" id="myOverlay"></div>
+
+  <!-- !PAGE CONTENT! -->
+  <div class="w3-main" style="margin-left:300px">
+
+    <!-- Header -->
+    <header id="portfolio" class="portfolio-header">
+      <span class="w3-button w3-hide-large w3-xxlarge" onclick="w3_open()" style="color: var(--accent-primary)"><i class="fa fa-bars"></i></span>
+      <div class="w3-container">
+        <h1 class="portfolio-title"><b>Professional Portfolio</b></h1>
+      </div>
+    </header>
+
+    <!-- About Section -->
+    <div class="w3-container w3-padding-large section" style="margin-bottom:32px" id="about">
+      <h4 class="section-title"><b>ABOUT ME</b></h4>
+      <div class="portfolio-card">
+        <p class="portfolio-text">I am a detail-oriented professional with a strong background in academic quality assurance and operational excellence. My expertise lies in bridging the gap between complex data and actionable insights, particularly within the context of institutional accreditation and stakeholder engagement. With a proactive approach to problem-solving, I've successfully implemented process improvements that enhance both efficiency and transparency. I am passionate about using my technical skills in Excel and VBA to streamline workflows and support strategic goals like Corporate Responsibility and Sustainability.</p>
+      </div>
+    </div>
+
+    <!-- Projects Grid-->
+    <div class="w3-container w3-padding-large section" id="projects">
+      <h4 class="section-title">Recent Projects</h4>
+      <div class="w3-row-padding" style="margin:0 -16px; display: flex; flex-wrap: wrap;">
+        <div class="w3-third w3-margin-bottom" style="display: flex;">
+          <div class="portfolio-card project-card reflection-section">
+            <div class="project-img-wrapper">
+              <img src="Figure 1.PNG" alt="Figure 1" class="project-img">
+              <img src="Figure 2 .PNG" alt="Figure 2" class="project-img">
+            </div>
+            <p class="card-title"><b>Quality Assurance & Performance</b></p>
+            <p class="portfolio-text">Coordinating educational quality monitoring, ensuring high standards and 100% compliance in performance tracking (2023-2025).</p>
+            <div class="portfolio-tags">
+              <span class="portfolio-tag tag-cyan">Quality</span>
+              <span class="portfolio-tag tag-magenta">Performance</span>
+            </div>
+          </div>
+        </div>
+        <div class="w3-third w3-margin-bottom" style="display: flex;">
+          <div class="portfolio-card project-card reflection-section">
+            <div class="project-img-wrapper">
+              <img src="Figure 12 .PNG" alt="Figure 12" class="project-img">
+            </div>
+            <p class="card-title"><b>Athena Swan Accreditation</b></p>
+            <p class="portfolio-text">Empowering institutional change through data analysis and automated reporting for silver-level accreditation.</p>
+            <div class="portfolio-tags">
+              <span class="portfolio-tag tag-cyan">Analysis</span>
+              <span class="portfolio-tag tag-yellow">VBA</span>
+            </div>
+          </div>
+        </div>
+        <div class="w3-third w3-margin-bottom" style="display: flex;">
+          <div class="portfolio-card project-card reflection-section">
+            <div class="project-img-wrapper">
+              <img src="Figure 10.PNG" alt="Figure 10: Overview of developed VBA tools and scripts" class="project-img">
+              <img src="Figure 11.PNG" alt="Figure 11: Documentation and guidance provided for shared tools" class="project-img">
+            </div>
+            <p class="card-title"><b>Operational Excellence</b></p>
+            <p class="portfolio-text">Optimizing departmental workflows and task management using advanced data tools and project coordination.</p>
+            <div class="portfolio-tags">
+              <span class="portfolio-tag tag-magenta">Productivity</span>
+              <span class="portfolio-tag tag-yellow">Excel</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="w3-row-padding" style="margin:0 -16px; display: flex; flex-wrap: wrap;">
+        <div class="w3-third w3-margin-bottom" style="display: flex;">
+          <div class="portfolio-card project-card reflection-section">
+            <div class="project-img-wrapper">
+              <img src="Figure 8 .PNG" alt="Figure 8: Presentation to School Leadership Team - Introduction" class="project-img">
+              <img src="Figure 9 .PNG" alt="Figure 9: Presentation to School Leadership Team - Checklist" class="project-img">
+            </div>
+            <p class="card-title"><b>Stakeholder Collaboration</b></p>
+            <p class="portfolio-text">Building bridges between internal teams and external partners to enhance course content and professional networking.</p>
+            <div class="portfolio-tags">
+              <span class="portfolio-tag tag-cyan">Collaboration</span>
+              <span class="portfolio-tag tag-magenta">Partnership</span>
+            </div>
+          </div>
+        </div>
+        <div class="w3-third w3-margin-bottom" style="display: flex;">
+          <div class="portfolio-card project-card reflection-section">
+            <div class="project-img-wrapper">
+              <img src="Figure 13 .PNG" alt="Figure 13: Logical file structure for professional pathways" class="project-img">
+              <img src="Figure 14 .PNG" alt="Figure 14: Development of teaching materials" class="project-img">
+            </div>
+            <p class="card-title"><b>Strategic Support & Ops</b></p>
+            <p class="portfolio-text">Providing essential technical and administrative support for development initiatives and process automation.</p>
+            <div class="portfolio-tags">
+              <span class="portfolio-tag tag-cyan">Operations</span>
+              <span class="portfolio-tag tag-yellow">Automation</span>
+            </div>
+          </div>
+        </div>
+        <div class="w3-third w3-margin-bottom" style="display: flex;">
+          <div class="portfolio-card project-card reflection-section">
+            <div class="project-img-wrapper">
+              <img src="Figure 4 .PNG" alt="Figure 4: Leadership acknowledgment of 100% submission rate" class="project-img">
+              <img src="Figure 5.PNG" alt="Figure 5: Recognition of achievement" class="project-img">
+            </div>
+            <p class="card-title"><b>Data Analysis & Reporting</b></p>
+            <p class="portfolio-text">Translating complex survey data into clear, actionable reports to drive evidence-based decision making.</p>
+            <div class="portfolio-tags">
+              <span class="portfolio-tag tag-magenta">Analysis</span>
+              <span class="portfolio-tag tag-yellow">Reporting</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Experience Section -->
+    <div class="w3-container w3-padding-large section" style="margin-bottom:32px" id="experience">
+      <h4 class="section-title"><b>Quality & Compliance</b></h4>
+      <div class="portfolio-card project-card reflection-section">
+        <div class="project-img-wrapper">
+          <img src="Figure 1.PNG" alt="Figure 1: Overall documentation compliance dashboard" class="project-img">
+          <img src="Figure 4 .PNG" alt="Figure 4: Leadership acknowledgment of 100% submission rate" class="project-img">
+        </div>
+        <ul class="w3-ul portfolio-list no-border">
+          <li class="w3-padding-small portfolio-text"><i class="fa fa-check-square-o fa-fw w3-margin-right text-bright"></i>Ensured complete and accurate documentation across all module quality reviews</li>
+          <li class="w3-padding-small portfolio-text"><i class="fa fa-newspaper-o fa-fw w3-margin-right text-bright"></i>Authored a new quality assurance section in the staff newsletter to improve academic engagement</li>
+          <li class="w3-padding-small portfolio-text"><i class="fa fa-line-chart fa-fw w3-margin-right text-bright"></i>Monitored and reported on MDEP and Module Box performance metrics</li>
+          <li class="w3-padding-small portfolio-text"><i class="fa fa-exclamation-triangle fa-fw w3-margin-right text-bright"></i>Identified and proactively addressed modules requiring additional support or review</li>
+          <li class="w3-padding-small portfolio-text"><i class="fa fa-users fa-fw w3-margin-right text-bright"></i>Presented performance findings and improvement strategies to the School Leadership Team</li>
+          <li class="w3-padding-small portfolio-text"><i class="fa fa-trophy fa-fw w3-margin-right text-bright"></i>Successfully achieved a 100% submission rate for MDEP collections (2023 - 2025)</li>
+          <li class="w3-padding-small portfolio-text"><i class="fa fa-calendar fa-fw w3-margin-right text-bright"></i>Facilitated collaborative meetings between external examiners and academic staff</li>
+        </ul>
+      </div>
+
+      <h4 class="section-title"><b>Strategic Support & Administration</b></h4>
+      <div class="portfolio-card project-card reflection-section">
+        <div class="project-img-wrapper">
+          <img src="Figure 8 .PNG" alt="Figure 8: Presentation to School Leadership Team" class="project-img">
+          <img src="Figure 13 .PNG" alt="Figure 13: Logical file structure" class="project-img">
+        </div>
+        <ul class="w3-ul portfolio-list no-border">
+          <li class="w3-padding-small portfolio-text"><i class="fa fa-gears w3-margin-right text-bright"></i>Provided technical leadership and support during staff development events</li>
+          <li class="w3-padding-small portfolio-text"><i class="fa fa-edit w3-margin-right text-bright"></i>Collaborated with academics to develop and refine short course materials</li>
+          <li class="w3-padding-small portfolio-text"><i class="fa fa-certificate w3-margin-right text-bright"></i>Administrative lead for the successful Athena Swan accreditation process</li>
+          <li class="w3-padding-small portfolio-text"><i class="fa fa-envelope-o w3-margin-right text-bright"></i>Managed communications with internal and external partners for course placements</li>
+        </ul>
+      </div>
+
+      <h4 class="section-title"><b>Data & Productivity</b></h4>
+      <div class="portfolio-card project-card reflection-section">
+        <div class="project-img-wrapper">
+          <img src="Figure 10.PNG" alt="Figure 10: Overview of developed VBA tools" class="project-img">
+          <img src="Figure 12 .PNG" alt="Figure 12" class="project-img">
+        </div>
+        <ul class="w3-ul portfolio-list no-border">
+          <li class="w3-padding-small portfolio-text"><i class="fa fa-file-excel-o w3-margin-right text-bright"></i>Designed Excel-based systems to optimize workload and team task assignments</li>
+          <li class="w3-padding-small portfolio-text"><i class="fa fa-code w3-margin-right text-bright"></i>Developed VBA macros to automate data tracking and reduce manual administrative time</li>
+          <li class="w3-padding-small portfolio-text"><i class="fa fa-bar-chart w3-margin-right text-bright"></i>Transformed raw survey data into meaningful insights for the Athena Swan application</li>
+        </ul>
+      </div>
+
+      <h4 class="section-title"><b>Leadership & Recruitment</b></h4>
+      <div class="portfolio-card project-card reflection-section">
+        <div class="project-img-wrapper">
+          <img src="Figure 7 .PNG" alt="Figure 7: Final version of the Quality Matters newsletter" class="project-img">
+        </div>
+        <ul class="w3-ul portfolio-list no-border">
+          <li class="w3-padding-small portfolio-text"><i class="fa fa-id-card-o w3-margin-right text-bright"></i>Served as a panel member for MBA internship recruitment and selection</li>
+          <li class="w3-padding-small portfolio-text"><i class="fa fa-search w3-margin-right text-bright"></i>Lead candidate screening and competency-based interviewing for diverse applicant pools</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="w3-container w3-padding-large section" style="margin-bottom:32px" id="evaluation">
+      <h4 class="section-title"><b>EVALUATION OF EVIDENCE</b></h4>
+      <div class="portfolio-card project-card">
+        <h5 class="card-title">Improving Academic Quality Through Data, Systems, and Collaboration</h5>
+        <h6 class="text-bright">Introduction (LO1, LO2)</h6>
+        <p class="portfolio-text">In my current role, I work at the intersection of academic quality assurance, data analysis, and stakeholder coordination. My day-to-day focus is on making sure that academic processes run smoothly, remain transparent, and ultimately support both staff and students. Through this experience, I have developed a strong appreciation for how structured systems, clear communication, and data-led decision-making can genuinely improve organisational performance.</p>
+        <p class="portfolio-text">I see Corporate Responsibility and Sustainability (CR&S) as more than just a theoretical concept. To me, it is about how organisations embed ethical, social, and governance considerations into their everyday work. Within higher education, this is particularly visible in how institutions maintain academic standards, ensure accountability, and promote continuous improvement (Maak et al., 2022). My role contributes directly to this by supporting governance processes, monitoring performance, and working closely with a wide range of stakeholders.</p>
+      </div>
+
+      <div class="portfolio-card project-card reflection-section">
+        <h6 class="text-bright">Strengthening Academic Governance Through Systems (LO1, LO3 | K3, K18, S1)</h6>
+        <p class="portfolio-text">A key part of my role involves managing module documentation through structured systems known as “module boxes”. These contain essential academic materials such as module handbooks, specifications, and assessment documentation. While this work might initially seem administrative, I have come to understand that it plays a crucial role in maintaining academic quality and consistency.</p>
+        <p class="portfolio-text">Making sure these documents are complete and accurate helps ensure that modules are delivered consistently and that students receive a fair and well-structured learning experience. Without this level of organisation, there is a real risk of inconsistency across modules.</p>
+        <p class="portfolio-text">To improve visibility and accountability, I developed Excel-based dashboards to track submission status across modules. These dashboards use a simple colour-coded system, which makes it easy to identify where action is needed.</p>
+        <p class="portfolio-text">As shown in Figure 1, I created an overall view that summarises compliance across all key documentation areas.</p>
+        <div class="project-img-wrapper">
+          <img src="Figure 1.PNG" alt="Figure 1: Overall documentation compliance dashboard" class="project-img">
+        </div>
+        <p class="portfolio-text">Figures 2 and 3 then show how this approach can be applied at a more detailed level, allowing me to identify specific modules that require attention.</p>
+        <div class="project-img-wrapper">
+          <img src="Figure 2 .PNG" alt="Figure 2: Detailed module tracking example 1" class="project-img">
+          <img src="Figure 3 .PNG" alt="Figure 3: Detailed module tracking example 2" class="project-img">
+        </div>
+        <p class="portfolio-text">This approach reflects wider CR&S principles, particularly the idea that sustainable practices should be embedded into everyday systems rather than treated as an add-on (Blowfield and Murray, 2019). It also demonstrates my ability to apply quality assurance techniques and use structured planning tools to improve outcomes.</p>
+      </div>
+
+      <div class="portfolio-card project-card reflection-section">
+        <h6 class="text-bright">Using Data to Drive Improvement (LO4, LO8 | K4, K2, S12, S13)</h6>
+        <p class="portfolio-text">Data has become central to how I approach problem-solving in my role. By analysing module submission data, I have been able to identify trends, highlight risks, and support more informed decision-making.</p>
+        <p class="portfolio-text">Figures 2 and 3 clearly show how dashboards can reveal variation in performance across modules. Being able to interpret this data allowed me to prioritise actions and communicate effectively with colleagues.</p>
+        <p class="portfolio-text">One of the most significant outcomes of this work was achieving a 100% submission rate for MDEP collections. This is evidenced in Figures 4 and 5, where senior leadership acknowledged the achievement.</p>
+        <div class="project-img-wrapper">
+          <img src="Figure 4 .PNG" alt="Figure 4: Leadership acknowledgment of 100% submission rate" class="project-img">
+          <img src="Figure 5.PNG" alt="Figure 5: Recognition of achievement from senior management" class="project-img">
+        </div>
+        <p class="portfolio-text">This experience reinforced my understanding of how data can be used not just to report on performance, but to actively drive improvement (Hopkins, 2016). It also demonstrated the importance of influencing behaviour, as achieving full compliance required consistent engagement with stakeholders.</p>
+        <p class="portfolio-text">That said, I recognise that this success came with challenges. Reaching 100% required a considerable amount of manual follow-up, which is not always sustainable. This has encouraged me to think more critically about how systems can be improved to reduce reliance on reactive processes and instead support more proactive ways of working.</p>
+      </div>
+
+      <div class="portfolio-card project-card reflection-section">
+        <h6 class="text-bright">Improving Communication and Engagement (LO2, LO6 | K9, S5)</h6>
+        <p class="portfolio-text">Alongside data and systems, communication has been a key focus of my work. I developed a “Quality Matters” section within a departmental newsletter to provide clear and consistent guidance to academic staff.</p>
+        <p class="portfolio-text">Figures 6 and 7 show both the structure and the final version of this communication. My aim was to make expectations as clear as possible, particularly around required documentation and key deadlines.</p>
+        <div class="project-img-wrapper">
+          <img src="Figure 6 .PNG" alt="Figure 6: Structure and drafting of the Quality Matters section" class="project-img">
+          <img src="Figure 7 .PNG" alt="Figure 7: Final version of the Quality Matters newsletter" class="project-img">
+        </div>
+        <p class="portfolio-text">Through this, I hoped to reduce uncertainty and create a shared understanding of quality standards across the department. This reflects the importance of tailoring communication to different audiences and maintaining strong working relationships.</p>
+        <p class="portfolio-text">However, I quickly realised that communication alone is not always enough. While the newsletter improved awareness, it did not always lead to immediate action. This highlighted the need to combine communication with other approaches, such as follow-ups and data monitoring, to achieve meaningful change.</p>
+      </div>
+
+      <div class="portfolio-card project-card reflection-section">
+        <h6 class="text-bright">Stakeholder Engagement (LO5, LO6 | K7, K8, S6, S7)</h6>
+        <p class="portfolio-text">A large part of my role involves working with a range of stakeholders, both internal and external. This includes coordinating short course approvals, supporting academic colleagues, and organising events.</p>
+        <p class="portfolio-text">Figures 8 and 9 show examples of presentations I delivered to senior leadership. In these, I outlined key requirements, identified risks, and suggested improvements. This required me to present data in a clear and accessible way, while also making practical recommendations.</p>
+        <div class="project-img-wrapper">
+          <img src="Figure 8 .PNG" alt="Figure 8: Presentation to School Leadership Team - Introduction" class="project-img">
+          <img src="Figure 9 .PNG" alt="Figure 9: Presentation to School Leadership Team - Checklist and Requirements" class="project-img">
+        </div>
+        <p class="portfolio-text">This work reflects the principles of stakeholder theory, which emphasises the importance of balancing different perspectives to achieve effective outcomes (Freeman, 1984). Through this experience, I have developed my ability to communicate clearly, negotiate where needed, and build strong working relationships.</p>
+        <p class="portfolio-text">At the same time, I have learned that stakeholder engagement can be complex. Different teams have different priorities and pressures, and aligning these can sometimes be challenging. This has helped me develop a more flexible and understanding approach when working with others.</p>
+      </div>
+
+      <div class="portfolio-card project-card reflection-section">
+        <h6 class="text-bright">Data Analysis and Technical Solutions (LO8, LO4 | K14, K15, S22)</h6>
+        <p class="portfolio-text">I have also focused on improving efficiency through the use of data and technology. I developed VBA-based tools to automate tasks and improve how data is tracked, as shown in Figures 10 and 11.</p>
+        <div class="project-img-wrapper">
+          <img src="Figure 10.PNG" alt="Figure 10: Overview of developed VBA tools and scripts" class="project-img">
+          <img src="Figure 11.PNG" alt="Figure 11: Documentation and guidance provided for shared tools" class="project-img">
+        </div>
+        <p class="portfolio-text">These tools helped reduce manual work and made processes more reliable. I also made sure to provide guidance so that others could use them effectively, which is important for long-term sustainability.</p>
+        <p class="portfolio-text">In addition, I worked on analysing survey data for an equality and inclusion initiative. Figure 12 shows how I transformed raw data into a more structured and visual format, making it easier to understand.</p>
+        <div class="project-img-wrapper">
+          <img src="Figure 12 .PNG" alt="Figure 12" class="project-img">
+        </div>
+        <p class="portfolio-text">This experience reinforced the importance of presenting data clearly, not just accurately. It also reflects the role of data in supporting informed decision-making within organisations (Hira, 2020).</p>
+      </div>
+
+      <div class="portfolio-card project-card reflection-section">
+        <h6 class="text-bright">Operational Systems and Projects (LO4, LO8 | S1, S3)</h6>
+        <p class="portfolio-text">Beyond data analysis, I contributed to organising project materials within professional pathways. Figures 13, 14, and 15 show how I structured files, supported teaching material development, and contributed to website templates.</p>
+        <div class="project-img-wrapper">
+          <img src="Figure 13 .PNG" alt="Figure 13: Logical file structure for professional pathways" class="project-img">
+          <img src="Figure 14 .PNG" alt="Figure 14: Development and organization of teaching materials" class="project-img">
+          <img src="Figure 15 .PNG" alt="Figure 15: Website templates developed for professional pathways" class="project-img">
+        </div>
+        <p class="portfolio-text">This work required careful organisation and attention to detail, ensuring that materials were easy to access and use. It also supported collaboration across teams, which is essential in a busy academic environment.</p>
+        <p class="portfolio-text">Through this, I developed stronger project management skills and gained a better understanding of how well-organised systems can support both efficiency and collaboration.</p>
+      </div>
+
+      <div class="portfolio-card project-card">
+        <h6 class="text-bright">Conclusion</h6>
+        <p class="portfolio-text">Overall, my experience has shown me that improving academic quality is not about one single solution, but about combining systems, data, communication, and collaboration.</p>
+        <p class="portfolio-text">By developing dashboards, improving communication, engaging with stakeholders, and introducing technical solutions, I have contributed to creating a more transparent and accountable working environment.</p>
+        <p class="portfolio-text">At the same time, I have become more aware of the importance of sustainability in how systems are designed. Moving forward, I want to focus on creating solutions that are not only effective, but also scalable and easier for others to use.</p>
+      </div>
+
+      <div class="portfolio-card">
+        <h5 class="card-title">References (Harvard Style)</h5>
+        <ul class="w3-ul portfolio-list no-border">
+          <li class="w3-padding-small portfolio-text">Blowfield, M. and Murray, A. (2019) Corporate Responsibility. Oxford: Oxford University Press.</li>
+          <li class="w3-padding-small portfolio-text">Freeman, R.E. (1984) Strategic Management: A Stakeholder Approach. Boston: Pitman.</li>
+          <li class="w3-padding-small portfolio-text">Hira, A. (2020) ‘Developing State Capacity: The Missing Variable for Corporate Social Responsibility?’, Journal of Developing Societies, 36(3).</li>
+          <li class="w3-padding-small portfolio-text">Hopkins, M. (2016) CSR and Sustainability. London: Routledge.</li>
+          <li class="w3-padding-small portfolio-text">Maak, T. et al. (2022) The Routledge Companion to Corporate Social Responsibility. London: Routledge.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="w3-container w3-padding-32 portfolio-footer">
+      <div class="w3-row-padding">
+        <div class="w3-half">
+          <h3 class="brand-text" style="font-size: 18px;"><b>Keshaan Pitt</b></h3>
+          <p class="text-dim" style="font-size: 12px;">Academic Quality & Operations Professional specializing in data-driven excellence and Corporate Responsibility.</p>
+        </div>
+        <div class="w3-half">
+          <h5 class="text-bright" style="font-size: 14px;"><b>SAY HELLO</b></h5>
+          <p class="portfolio-text" style="font-size: 12px;"><i class="fa fa-envelope fa-fw w3-margin-right"></i> kpitt@uel.ac.uk</p>
+          <p class="portfolio-text" style="font-size: 12px;"><i class="fa fa-envelope fa-fw w3-margin-right"></i> u2202380@uel.ac.uk</p>
+          <p class="portfolio-text" style="font-size: 12px;"><i class="fa fa-linkedin fa-fw w3-margin-right"></i> linkedin.com/in/keshaanpitt</p>
+        </div>
+      </div>
+    </footer>
+
+    <div class="w3-container w3-padding-16 portfolio-copyright w3-center">
+      <p>&copy; 2024 Keshaan Pitt. Built with care.</p>
+    </div>
+
+    <!-- Image Modal -->
+    <div id="imageModal" class="portfolio-modal">
+      <span class="portfolio-modal-close">&times;</span>
+      <div class="portfolio-modal-content" id="modalContent">
+        <!-- Evidence items will be shown here -->
+      </div>
+    </div>
+
+    <!-- End page content -->
+  </div>
+
+  <script src="js/app.js"></script>
+</body>
+
+</html>

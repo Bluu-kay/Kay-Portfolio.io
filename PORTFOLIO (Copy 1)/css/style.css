@@ -1,0 +1,751 @@
+/*! HTML5 Boilerplate v9.0.1 | MIT License | https://html5boilerplate.com/ */
+
+/* main.css 3.0.0 | MIT License | https://github.com/h5bp/main.css#readme */
+
+:root {
+  --bg-color: #f8fafc;       /* Light Slate 50 */
+  --card-bg: #ffffff;
+  --sidebar-bg: #f1f5f9;     /* Light Slate 100 */
+  --text-main: #1e293b;      /* Slate 800 */
+  --text-muted: #64748b;     /* Slate 500 */
+  --accent-primary: #0284c7; /* Sky 600 */
+  --accent-secondary: #4f46e5;/* Indigo 600 */
+  --accent-tertiary: #d97706; /* Amber 600 */
+  --border-color: #e2e8f0;   /* Slate 200 */
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-color: #0f172a;
+    --card-bg: #1e293b;
+    --sidebar-bg: #0f172a;
+    --text-main: #f8fafc;
+    --text-muted: #cbd5e1;
+    --accent-primary: #38bdf8;
+    --accent-secondary: #818cf8;
+    --accent-tertiary: #fbbf24;
+    --border-color: #334155;
+  }
+}
+
+html {
+  color: var(--text-main);
+  font-size: 1em;
+  line-height: 1.6;
+  font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  scroll-behavior: smooth;
+  background-color: var(--bg-color);
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  -webkit-user-select: none; /* Safari */
+  -ms-user-select: none; /* IE 10 and Consumer Preview */
+  user-select: none; /* Standard syntax */
+}
+
+h1, h2, h3, h4, h5, h6, .portfolio-title, .brand-text {
+  font-family: 'Inter', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  font-weight: 700;
+  transition: color 0.5s ease 0.2s;
+}
+
+.theme-bg, .portfolio-sidebar, .portfolio-card, .portfolio-header, .portfolio-footer {
+  transition: background-color 0.5s ease 0.2s, border-color 0.5s ease 0.2s, color 0.5s ease 0.2s, transform 0.3s;
+}
+
+/* ==========================================================================
+   Modern Theme Classes
+   ========================================================================== */
+
+.theme-bg {
+  background-color: var(--bg-color) !important;
+  color: var(--text-main) !important;
+}
+
+.color-picker {
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 30px;
+  background-color: transparent;
+  border: 1px solid var(--border-color);
+  cursor: pointer;
+  padding: 0;
+  border-radius: 4px;
+}
+
+.color-picker::-webkit-color-swatch {
+  border: none;
+  border-radius: 3px;
+  background-color: var(--accent-primary);
+}
+
+.color-picker::-moz-color-swatch {
+  border: none;
+  border-radius: 3px;
+  background-color: var(--accent-primary);
+}
+
+.loader-bg {
+  background-color: var(--bg-color) !important;
+}
+
+.portfolio-sidebar {
+  background-color: var(--sidebar-bg) !important;
+  color: var(--text-main) !important;
+  border-right: 1px solid var(--border-color);
+  box-shadow: none;
+  padding-top: 10px;
+}
+
+.user-avatar {
+  width: 50px;
+  height: 50px;
+  background-color: var(--accent-primary);
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: bold;
+  font-size: 18px;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1);
+  border-radius: 50%;
+  transition: background-color 0.5s ease 0.2s;
+}
+
+.brand-text {
+  color: var(--text-main);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.text-dim {
+  color: var(--text-muted) !important;
+  transition: color 0.5s ease 0.2s;
+}
+
+.text-bright {
+  color: var(--accent-primary) !important;
+  transition: color 0.5s ease 0.2s;
+}
+
+.nav-item {
+  color: var(--text-main) !important;
+  transition: all 0.3s ease;
+  border-left: 3px solid transparent;
+}
+
+.nav-item:hover, .nav-item.active {
+  background-color: var(--border-color) !important;
+  color: var(--accent-primary) !important;
+  border-left: 3px solid var(--accent-primary);
+  padding-left: 20px !important;
+}
+
+.portfolio-footer p, .portfolio-footer a {
+  margin: 8px 0;
+}
+
+.portfolio-header {
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: 10px;
+  padding-top: 5px;
+  background-color: var(--bg-color);
+  position: sticky;
+  top: 0;
+  z-index: 4;
+}
+
+.portfolio-title {
+  color: var(--text-main);
+  letter-spacing: normal;
+}
+
+.portfolio-button {
+  background: transparent;
+  color: var(--text-main);
+  border: 1px solid var(--accent-primary);
+  padding: 8px 16px;
+  margin-right: 5px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  font-size: 12px;
+  border-radius: 4px;
+}
+
+.portfolio-button:hover, .portfolio-button.active {
+  background-color: var(--accent-primary);
+  color: #fff !important;
+  box-shadow: none;
+}
+
+.portfolio-card {
+  background-color: var(--card-bg) !important;
+  border: 1px solid var(--border-color);
+  margin-bottom: 24px;
+  position: relative;
+  border-radius: 12px;
+  cursor: default;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-height: 40px;
+  padding: 24px;
+  width: 100%;
+  box-sizing: border-box;
+  gap: 12px;
+  box-shadow: 0 1px 3px 0 rgb(0 0 0 / 0.1), 0 1px 2px -1px rgb(0 0 0 / 0.1);
+}
+
+.project-card, .reflection-section {
+  min-height: 250px;
+  user-select: none;
+  height: 100%;
+  gap: 0;
+  transition: all 0.3s ease;
+}
+
+.reflection-section {
+  cursor: pointer;
+}
+
+.reflection-section:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+  border-color: var(--accent-primary);
+}
+
+.project-card > .card-title {
+  margin-top: 0 !important;
+  min-height: 45px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.project-card .portfolio-text {
+  display: block;
+  overflow: visible;
+  flex-grow: 1;
+  margin-bottom: 16px;
+}
+
+.card-img-container {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 180px;
+  background-color: var(--card-bg);
+  display: block;
+  z-index: 1;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+}
+
+.project-img-wrapper {
+  display: none;
+}
+
+.clickable-evidence {
+  display: block !important;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.clickable-evidence:hover {
+  transform: scale(1.02);
+}
+
+.modal-evidence-wrapper {
+  margin-bottom: 30px;
+  background-color: var(--card-bg);
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  border: 1px solid var(--border-color);
+}
+
+.modal-evidence-wrapper img {
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  margin-bottom: 0 !important;
+}
+
+.modal-caption {
+  padding: 15px 20px;
+  margin: 0 !important;
+  text-align: center;
+  font-weight: 600;
+  border-top: 1px solid var(--border-color);
+  background-color: var(--card-bg);
+}
+
+/* Card content padding */
+.portfolio-card > p, .portfolio-card > span, .portfolio-card > h5, .portfolio-card > h6, .portfolio-card > .card-title, .portfolio-card > ul, .portfolio-tag {
+  padding-left: 0;
+  padding-right: 0;
+  padding-top: 0;
+  padding-bottom: 0;
+  margin: 0;
+  position: relative;
+  z-index: 0;
+  transition: opacity 0.3s ease;
+}
+
+/* Add extra padding at the bottom of the card for the last element */
+.portfolio-card > *:last-child {
+  padding-bottom: 0;
+}
+
+.portfolio-card > .card-title {
+  padding-top: 0;
+}
+
+.portfolio-card > h6.w3-margin-top {
+  margin-top: 10px !important;
+}
+
+.project-img {
+  width: 100% !important;
+  height: auto;
+  display: block;
+}
+
+.portfolio-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+.card-title {
+  margin-top: 15px;
+  color: var(--accent-primary);
+  font-family: inherit;
+  font-weight: 700;
+  transition: color 0.5s ease 0.2s;
+}
+
+.section {
+  padding-top: 10px !important;
+  padding-bottom: 10px !important;
+}
+
+.section-title {
+  color: var(--text-main);
+  text-transform: uppercase;
+  border-left: 4px solid var(--accent-primary);
+  padding-left: 15px;
+  margin-top: 32px;
+  margin-bottom: 16px;
+  transition: all 0.5s ease 0.2s;
+}
+
+.portfolio-hr {
+  border-color: var(--border-color);
+}
+
+.progress-bg {
+  background-color: var(--border-color);
+  height: 10px;
+  margin-bottom: 15px;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  background-color: var(--accent-primary);
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff !important;
+  font-weight: bold;
+  font-size: 10px;
+  box-shadow: none;
+  transition: background-color 0.5s ease 0.2s;
+}
+
+.bar-magenta {
+  background-color: var(--accent-secondary);
+  transition: background-color 0.5s ease 0.2s;
+}
+
+.bar-yellow {
+  background-color: var(--accent-tertiary);
+  transition: background-color 0.5s ease 0.2s;
+}
+
+.button-long {
+  background-color: var(--accent-primary);
+  color: #fff !important;
+  border: none;
+  padding: 12px 24px;
+  font-family: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease, transform 0.2s;
+  text-transform: uppercase;
+  border-radius: 6px;
+}
+
+.button-long:hover {
+  box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1);
+  transform: translateY(-2px);
+}
+
+.portfolio-footer {
+  background-color: var(--sidebar-bg) !important;
+  border-top: 1px solid var(--border-color);
+  color: var(--text-main) !important;
+}
+
+.portfolio-link {
+  color: var(--accent-primary) !important;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.portfolio-link:hover {
+  text-decoration: underline;
+}
+
+.portfolio-list li {
+  border-bottom: 1px solid var(--border-color) !important;
+}
+
+.no-border li {
+  border-bottom: none !important;
+}
+
+.portfolio-text {
+  color: var(--text-main) !important;
+}
+
+#experience .portfolio-card {
+  justify-content: center;
+}
+
+.portfolio-tag {
+  display: inline-block;
+  text-align: center;
+  font-size: 11px;
+  background-color: transparent;
+  text-transform: uppercase;
+  border-radius: 20px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+  width: fit-content;
+  margin: 0;
+  box-sizing: border-box;
+  padding: 2px 10px;
+}
+
+.tag-cyan { border: 1px solid var(--accent-primary); color: var(--accent-primary); }
+.tag-magenta { border: 1px solid var(--accent-secondary); color: var(--accent-secondary); }
+.tag-yellow { border: 1px solid var(--accent-tertiary); color: var(--accent-tertiary); }
+
+.portfolio-copyright {
+  background-color: var(--bg-color);
+  color: var(--text-muted);
+  font-size: 12px;
+}
+
+/* ==========================================================================
+   Modal Styles
+   ========================================================================== */
+
+.portfolio-modal {
+  display: none;
+  position: fixed;
+  z-index: 10000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(15, 23, 42, 0.7);
+  backdrop-filter: blur(8px);
+  padding: 40px 0;
+  transition: opacity 0.4s ease;
+}
+
+.portfolio-modal-content {
+  margin: auto;
+  display: block;
+  width: 90%;
+  max-width: 1000px;
+  animation: modal-fade-in 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.portfolio-modal-content img, .evidence-card {
+  width: 100%;
+  height: auto;
+  display: block;
+  margin-bottom: 20px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  background-color: var(--card-bg);
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.portfolio-modal-content img {
+  padding: 0;
+}
+
+.evidence-card h3 {
+  color: var(--accent-primary);
+  margin-top: 0;
+  border-bottom: 1px solid var(--border-color);
+  padding-bottom: 10px;
+  margin-bottom: 15px;
+  font-size: 1.2em;
+}
+
+.evidence-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.evidence-card li {
+  margin-bottom: 12px;
+  color: var(--text-main);
+  display: flex;
+  align-items: flex-start;
+}
+
+.evidence-card li i {
+  color: var(--accent-primary);
+  margin-right: 15px;
+  margin-top: 5px;
+}
+
+.portfolio-modal-close {
+  position: fixed;
+  top: 15px;
+  right: 35px;
+  color: var(--text-main);
+  font-size: 40px;
+  font-weight: bold;
+  transition: 0.3s;
+  cursor: pointer;
+  z-index: 10001;
+  opacity: 0.7;
+}
+
+.portfolio-modal-close:hover,
+.portfolio-modal-close:focus {
+  color: var(--accent-primary);
+  text-decoration: none;
+  cursor: pointer;
+  opacity: 1;
+}
+
+@keyframes modal-fade-in {
+  from {
+    transform: translateY(20px) scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+/* ==========================================================================
+   Author's custom styles (Loader)
+   ========================================================================== */
+
+#loader-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1000;
+  background-color: var(--bg-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.loader {
+  width: 40px;
+  aspect-ratio: 1;
+  position: relative;
+}
+.loader:before,
+.loader:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  margin: -8px 0 0 -8px;
+  width: 16px;
+  aspect-ratio: 1;
+  background: var(--accent-primary);
+  transition: background-color 0.5s ease 0.2s;
+  animation:
+    l1-1 2s  infinite,
+    l1-2 .5s infinite;
+}
+.loader:after {
+  background: var(--accent-secondary);
+  transition: background-color 0.5s ease 0.2s;
+  animation-delay: -1s,0s;
+}
+@keyframes l1-1 {
+  0%   {top:0   ;left:0}
+  25%  {top:100%;left:0}
+  50%  {top:100%;left:100%}
+  75%  {top:0   ;left:100%}
+  100% {top:0   ;left:0}
+}
+@keyframes l1-2 {
+   80%,100% {transform: rotate(0.5turn)}
+}
+
+.loader-hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* ==========================================================================
+   Helper classes
+   ========================================================================== */
+
+.hidden,
+:[hidden] {
+  display: none !important;
+}
+
+.visually-hidden {
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+.clearfix::before,
+.clearfix::after {
+  content: "";
+  display: table;
+}
+
+.clearfix::after {
+  clear: both;
+}
+
+@keyframes modal-fade-in {
+  from {
+    transform: translateY(20px) scale(0.95);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+/* ==========================================================================
+   Author's custom styles (Loader)
+   ========================================================================== */
+
+#loader-wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1000;
+  background-color: var(--bg-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: opacity 0.5s ease, visibility 0.5s ease;
+}
+
+.loader {
+  width: 40px;
+  aspect-ratio: 1;
+  position: relative;
+}
+.loader:before,
+.loader:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  margin: -8px 0 0 -8px;
+  width: 16px;
+  aspect-ratio: 1;
+  background: var(--accent-primary);
+  transition: background-color 0.5s ease 0.2s;
+  animation:
+    l1-1 2s  infinite,
+    l1-2 .5s infinite;
+}
+.loader:after {
+  background: var(--accent-secondary);
+  transition: background-color 0.5s ease 0.2s;
+  animation-delay: -1s,0s;
+}
+@keyframes l1-1 {
+  0%   {top:0   ;left:0}
+  25%  {top:100%;left:0}
+  50%  {top:100%;left:100%}
+  75%  {top:0   ;left:100%}
+  100% {top:0   ;left:0}
+}
+@keyframes l1-2 {
+   80%,100% {transform: rotate(0.5turn)}
+}
+
+.loader-hidden {
+  opacity: 0;
+  visibility: hidden;
+}
+
+/* ==========================================================================
+   Helper classes
+   ========================================================================== */
+
+.hidden,
+[hidden] {
+  display: none !important;
+}
+
+.visually-hidden {
+  border: 0;
+  clip: rect(0, 0, 0, 0);
+  height: 1px;
+  margin: -1px;
+  overflow: hidden;
+  padding: 0;
+  position: absolute;
+  white-space: nowrap;
+  width: 1px;
+}
+
+.clearfix::before,
+.clearfix::after {
+  content: "";
+  display: table;
+}
+
+.clearfix::after {
+  clear: both;
+}
